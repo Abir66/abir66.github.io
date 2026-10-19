@@ -1,30 +1,41 @@
 [
     {
-        "section": "Language",
-        "skill_icons" : [
-            "devicon-plain:cplusplus", 
-            "devicon-plain:python",
-            "devicon-plain:java",
-            "devicon-plain:javascript"
+        "section": "Languages",
+        "skills" : [
+            { "name": "C++", "icon": "devicon-plain:cplusplus" },
+            { "name": "Python", "icon": "devicon-plain:python" },
+            { "name": "Java", "icon": "devicon-plain:java" },
+            { "name": "JavaScript", "icon": "devicon-plain:javascript" }
         ]
     },
 
     {
         "section": "Development",
-        "skill_icons" : [
-            "devicon-plain:nodejs-wordmark",
-            "devicon-plain:svelte",
-            "devicon-plain:postgresql",
-            "devicon-plain:godot"
+        "skills" : [
+            { "name": "Spring Boot", "icon": "simple-icons:springboot" },
+            { "name": "Node.js", "icon": "devicon-plain:nodejs-wordmark" },
+            { "name": "React", "icon": "simple-icons:react" },
+            { "name": "FastAPI", "icon": "simple-icons:fastapi" }
         ]
     },
 
     {
-        "section": "Tools",
-        "skill_icons" : [
-            "devicon-plain:bash",
-            "devicon-plain:git",
-            "devicon-plain:docker"
+        "section": "Databases",
+        "skills" : [
+            { "name": "MySQL", "icon": "simple-icons:mysql" },
+            { "name": "PostgreSQL", "icon": "devicon-plain:postgresql" },
+            { "name": "Redis", "icon": "simple-icons:redis" },
+            { "name": "MongoDB", "icon": "devicon-plain:mongodb" }
+        ]
+    },
+
+    {
+        "section": "Cloud & Tools",
+        "skills" : [
+            { "name": "AWS", "icon": "devicon-plain:amazonwebservices-wordmark" },
+            { "name": "Cloudflare", "icon": "simple-icons:cloudflare" },
+            { "name": "Git", "icon": "devicon-plain:git" },
+            { "name": "Claude Code", "icon": "simple-icons:claude" }
         ]
     }
 ]

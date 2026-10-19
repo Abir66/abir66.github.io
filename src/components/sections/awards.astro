@@ -1,0 +1,12 @@
+---
+import SectionTitle from '$components/SectionTitle.astro'
+import * as Content from '$content/awards/awards.md';
+---
+<section id="awards" class="flex flex-col items-center justify-center my-20 py-20">
+    <div class="text-left py-2 mx-auto">
+        <SectionTitle section_title="Awards &amp; Achievements" />
+        <div class="prose dark:prose-invert">
+            <Content.Content />
+        </div>
+    </div>
+</section>

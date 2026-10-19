@@ -2,6 +2,7 @@
 project_title: "Genos"
 project_url: "https://github.com/Abir66/Genos-IEEE-CS-BUET-Gamejam-2023"
 image: "genos.png"
+date: "Jan 2023"
 tags: 
     - "Godot"
     - "GDScript"
@@ -16,4 +17,4 @@ links:
     
 ---
 A puzzle platformer game made with Godot game Engine at **GameJam 2023** organized by *IEEE BUET
-SBC*. This game was made under 5 days won the 2nd Runners Up prize at that contest.
+SBC*. Made in under 5 days, it won the 2nd Runners Up prize at that contest.

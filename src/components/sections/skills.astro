@@ -10,11 +10,13 @@ import skills from '$content/skills/skills.json'
         {skills.map(skill_section => (
             <div>
                 <p class="py-4">{skill_section.section}</p>
-                <div class="flex gap-4 mb-8 justify-center">
-                    {skill_section.skill_icons.map(skill => (
-                        <Icon name={skill} class="size-16  transition  hover:scale-125" />
+                <div class="flex flex-wrap gap-6 mb-8 justify-center">
+                    {skill_section.skills.map(skill => (
+                        <div class="flex flex-col items-center gap-2 w-20 transition hover:scale-110">
+                            <Icon name={skill.icon} title={skill.name} class="size-14" />
+                            <span class="text-xs opacity-80">{skill.name}</span>
+                        </div>
                     ))}
-                    
                 </div>
             </div>
         ))}

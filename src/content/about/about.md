@@ -1,11 +1,11 @@
 ---
-title: 'test title'
+title: 'About me'
 ---
 
-I am a final year student from **Department of CSE at BUET**. My university life has been a well-balanced blend of academics and extracurricular activities. I am a passionate problem solver. I love solving complex problems and break them down to simple tasks.
+I graduated from the **Department of CSE at BUET** in March 2025. These days I work as a software engineer at **Shipday**, a last-mile delivery startup, where I mostly work on backend services, APIs, and integrations with delivery and POS platforms.
 
-I have a strong passion for learning new things and others say I tend to catch new things very fast. I am also a good team player. Being part of teams I participated and won several programming and development related competitions like **GameJams, CTFs, Deep learning and Programming Contests**.
+During my undergrad, I got into research through my thesis on **multilingual LLM-based web agents** with Dr. Rifat Shahriyar, the **deepfake detection challenge at the IEEE Signal Processing Cup**, and a project on **LLM-generated code detection**. I am interested in research at the intersection of software engineering, applied AI, and security, and I am applying for PhD programs to explore it further.
 
-In addition to my academic pursuits, I’ve been actively involved in extracurricular activities. I currently serve as the **President** of **BUET Cyber Security Club**. In my sophomore, junior years I have voulenteered as a Graphics Designer at **IEEE Computer Society BUET Student Branch Chapter**. I later took on the role of Technical Committee Chair where I helped organize several successful events.
+Outside of coursework, I spent a lot of time competing. With different teams I took part in **CTFs, game jams, deep learning challenges, and programming contests**, and we did well in a few of them. I was also the **President of BUET Cyber Security Club**, where we organized workshops and a national-level CTF. Around the same time, I was one of the **core organizers of BUET CSE Fest 2024**, a month-long fest, where I led the CTF and Game Jam events.
 
-I love Travelling. I have explored several beautiful destinations in Bangladesh and India, with plans to travel to Nepal, AnnaPurna Base Camp and Japan in the near future. One of my bucket list goals is to visit **40 countries before I turn 40**. My other hobbies include photography, table tennis, cycling and anime.
+I love travelling. I have explored several beautiful places in Bangladesh and India, with plans to visit Nepal, the Annapurna Base Camp, and ~~Japan~~ (update: I recently traveled there 🇯🇵🗻) in the near future. One of my bucket list goals is to visit **40 countries before I turn 40**. My other hobbies include photography, table tennis, cycling, video games, and anime.

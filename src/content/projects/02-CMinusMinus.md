@@ -2,6 +2,7 @@
 project_title: "C Minus Minus"
 project_url: "https://c-minus-minus.vercel.app/"
 image: "cminusminus.png"
+date: "Nov 2022"
 tags: 
     - "Compiler"
     - "Bison"

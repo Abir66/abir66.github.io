@@ -5,11 +5,12 @@ import { Image } from 'astro:assets';
 interface Props {
    src: string;
    alt: string;
+   class?: string;
 }
 
-let { src, alt} = Astro.props;
+let { src, alt, class: className = 'w-full shadow-lg object-cover' } = Astro.props;
 src = '/src/images/projects/' + src
 const images = import.meta.glob<{ default: ImageMetadata }>('/src/images/projects/*.{jpeg,jpg,png,gif}');
 if (!images[src]) throw new Error(`"${src}" does not exist in glob: "src/assets/*.{jpeg,jpg,png,gif}"`);
 ---
-<Image src={images[src]()} alt={alt} class="w-full shadow-lg object-cover" />
+<Image src={images[src]()} alt={alt} class={className} />

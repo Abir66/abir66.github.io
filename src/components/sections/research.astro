@@ -1,0 +1,36 @@
+---
+import { Icon } from 'astro-icon/components'
+import SectionTitle from '$components/SectionTitle.astro'
+const research = await Astro.glob('$content/research/*.md');
+research.sort((a,b) => {return a.file.localeCompare(b.file)})
+---
+
+<section id ="research" class="min-h-screen flex flex-col items-center justify-center my-20 py-20">
+    <div class="text-justify py-2 mx-auto">
+        <SectionTitle section_title="Research" />
+
+        <div class="flex flex-col">
+            {research.map((work, index) => (
+            
+                <div class="prose dark:prose-invert">
+                <h2 class="text-left">{work.frontmatter.title}</h2>
+                <div class="flex flex-col sm:flex-row sm:gap-8 sm:items-baseline justify-between">
+                    <p class="text-left">{work.frontmatter.context}</p>
+                    <p class="mt-0 sm:shrink-0">{work.frontmatter.time_period}</p>
+                </div>
+                <p class="italic text-left">{work.frontmatter.status}</p>
+                <work.Content />
+                <div class="flex gap-4 flex-wrap">
+                    {work.frontmatter.links.map(link => (
+                    <a target="_blank" href={link.url} class="flex items-center gap-1 no-underline text-sm rounded-full bg-muted py-1 px-4 transition hover:scale-105">
+                        <Icon name="lucide:external-link" class="size-4" />
+                        <span class="text-xs sm:text-sm">{link.label}</span>
+                    </a>
+                    ))}
+                </div>
+                {index < research.length - 1 && <hr class="my-20 w-full border-t border-gray-400 dark:border-gray-600" />}
+                </div> 
+            ))}
+        </div>
+    </div>
+  </section>
