@@ -5,8 +5,8 @@ const educations = await Astro.glob('$content/education/*.md');
 educations.sort((a,b) => {return a.file.localeCompare(b.file)})
 ---
 
-<section id ="education" class="min-h-screen flex flex-col items-center justify-center my-20 py-20">
-    <div class="text-justify py-2 mx-auto">
+<section id ="education" class="min-h-screen flex flex-col items-center justify-center my-8 py-8 sm:my-20 sm:py-20">
+    <div class="text-left sm:text-justify py-2 mx-auto">
         <SectionTitle section_title="Education" />
 
         <div class="flex flex-col">
