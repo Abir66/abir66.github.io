@@ -89,7 +89,7 @@
 
 @media (max-width: 639px) {
   .prose {
-    font-size: 0.9375rem;
+    font-size: 0.875rem;
     line-height: 1.6;
   }
   .prose :where(p, ul, ol):not(:where(.not-prose *)) {
